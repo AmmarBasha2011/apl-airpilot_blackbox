@@ -1,0 +1,20 @@
+{
+  "name": "airpilot_blackbox",
+  "package": "airpilot-blackbox",
+  "version": "1.0.0",
+  "title": "مكتبة airpilot_blackbox للغة APL",
+  "description": "مكتبة airpilot_blackbox للغة APL. كلمات عربية للغة APL تلف حزمة airpilot_blackbox.",
+  "entry": "airpilot_blackbox_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "airpilot-blackbox"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "airpilot_blackbox"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-airpilot_blackbox"
+}
